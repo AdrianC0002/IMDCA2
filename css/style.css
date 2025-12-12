@@ -1,0 +1,108 @@
+/*Creates a smooth scroll from the top, to the bottom of the page*/
+html {
+  scroll-behavior: smooth;
+}
+
+/* Times New Roman will be the font for all text in the body, with a size of 1em and coloured in black*/
+body {
+  font-family: "Times New Roman", Times, serif;
+  font-size: 1em;
+  color: black;
+}
+
+h1 {
+  font-size: 3em;
+}
+
+/* Spacing between sections */
+.topics {
+  margin: 1.2rem;
+  padding-top: 5rem;
+  scroll-margin-top: 5rem;
+  text-align: justify;
+}
+
+/* The navbar background colour is set to chrome/metallic.*/
+.navbar {
+  background-color: #9b9b9b;
+  border: none;
+}
+
+/* Navbar links */
+.navbar .nav-link {
+  color: black;
+}
+
+/* Navbar links turn blue when they are hovered */
+.navbar .nav-link:hover {
+  color: blue;
+}
+
+/* h4 colour and font weight */
+h4 {
+  color: black;
+  font-weight: bold;
+  font-size: 1.8rem;
+}
+
+/* Table style, white colour and the text to be aligned to the left */
+table th {
+  color: white;
+  text-align: left;
+}
+
+table td {
+  text-align: left;
+}
+
+/* Contact page heading */
+#contact h5 {
+  color: rgba(47, 46, 46, 0.659);
+  font-weight: bold;
+}
+
+/* Makes the contact details a bit smaller.*/
+.contact-list .list-group-item {
+  font-size: 0.95rem;
+  padding-top: 0.6rem;
+  padding-bottom: 0.6rem;
+}
+
+/* max width to be 30em */
+.list-group {
+  max-width: 30em;
+}
+
+/* The link of the skill that is not chosen remains blue. */
+#skills .nav-link {
+  color: blue;
+}
+
+/* The link of the skill that is not chosen when hovered will turn green. */
+#skills .nav-link:hover {
+  color: green;
+}
+
+#skills .nav-link.active {
+  font-weight: bold;
+  color: black;
+}
+
+/* Make the images feel like they are clickable and a simple hover effect */
+.awards-img {
+  cursor: pointer;
+  transition: transform 0.4s ease-in-out;
+  width: 150%;
+  height: 300px;
+  object-fit: cover;
+}
+
+.awards-img:hover {
+  transform: scale(1.03);
+}
+
+#jobModalImg {
+  max-height: 260px;
+  object-fit: cover;
+  width: 100%;
+}

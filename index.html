@@ -1,0 +1,619 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Adrian Costea - Portfolio</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous" />
+
+  <link href="css/style.css" rel="stylesheet" type="text/css" />
+</head>
+
+<body>
+
+  <div class="container">
+
+    <nav class="navbar px-3 fixed-top">
+      <ul class="nav nav-pills">
+        <li class="nav-item">
+          <a class="nav-link" href="#about">About</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#skills">Skills</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#projects">Projects</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#education">Education</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#experience">Experience</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#hobbies">Hobbies</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#contact">Contact</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#awards">Awards & Certs</a>
+        </li>
+
+      </ul>
+    </nav>
+
+    <section id="home" class="topics">
+      <div class="text-center mb-4">
+        <h1 class="mb-2">Adrian Costea</h1>
+      </div>
+
+      <div>
+        <img class="float-end img-fluid rounded ms-4" src="images/myPhoto.jpg" width="230" height="230" alt="Adrian" />
+
+        <p class="mb-2">
+          I am a final year Computing student at Technological University of Dublin (Tallaght),
+          specialising in Machine Learning and Artificial Intelligence.
+        </p>
+
+        <p class="mb-2">
+          I am currently working part-time as a sales assistant at Office Shoes, on Grafton Street, Dublin 2.
+        </p>
+
+        <p class="mb-2">
+          This portfolio shows my skills, projects, education and work experience, and how each of them
+          prepare me for a graduate role or data analysis.
+        </p>
+
+      </div>
+    </section>
+
+    <section id="about" class="topics">
+      <h4>About Me</h4>
+
+      <div class="row">
+        <div class="col-8">
+          <p>
+            I am currently in Year 4 of a BSc in Computing at TU Dublin
+            (Tallaght). My coursework includes Software Development, Data Analysis, Advanced Database
+            Technologies, and Software Quality Assurance and Testing.
+          </p>
+          <p>
+            Before starting my Computing journey, I completed a Higher Degree in Software Engineering
+            where I studied modules such as, Interactive Computer Programming, Computer Aided
+            Design and Java.
+          </p>
+          <p>
+            I enjoy working with Python, SQL and Excel for data analysis.
+            Also, working for years in retail and completing an internship at HSE this year, I have developed strong
+            communication, problem-solving and leadership skills.
+          </p>
+        </div>
+
+        <a id="quickFactsBtn" class="btn btn-outline-primary" data-bs-toggle="collapse" href="#quickFactsCollapse"
+          role="button" aria-expanded="false" aria-controls="quickFactsCollapse">
+          See quick facts
+        </a>
+
+
+        <div class="collapse" id="quickFactsCollapse">
+          <div class="card">
+            <ul class="list-group list-group-flush">
+              <li class="list-group-item">Location: Dublin, Ireland</li>
+              <li class="list-group-item">Degree: BSc in Computing</li>
+              <li class="list-group-item">Current Role: Sales Assistant at Office Shoes</li>
+              <li class="list-group-item">Available: Graduate / Internship roles</li>
+            </ul>
+        </div>
+
+      </div>
+    </section>
+
+    <section id="skills" class="topics">
+      <h4>Skills</h4>
+      <p>Choose a category to view my skills.</p>
+
+      <nav>
+        <div class="nav nav-tabs" id="skills-tab" role="tablist">
+          <button class="nav-link active" id="nav-technical-tab" data-bs-toggle="tab" data-bs-target="#nav-technical"
+            type="button" role="tab" aria-controls="nav-technical" aria-selected="true">
+            Technical Skills
+          </button>
+
+          <button class="nav-link" id="nav-soft-tab" data-bs-toggle="tab" data-bs-target="#nav-soft" type="button"
+            role="tab" aria-controls="nav-soft" aria-selected="false">
+            Soft Skills
+          </button>
+        </div>
+      </nav>
+
+      <div class="tab-content" id="skills-tabContent">
+
+        <div class="tab-pane fade show active" id="nav-technical" role="tabpanel" aria-labelledby="nav-technical-tab">
+          <br>
+
+          <p class="mb-1">Python</p>
+          <div class="progress mb-3">
+            <div id="pythonBar" class="progress-bar bg-warning" role="progressbar" style="width: 0%">0%</div>
+          </div>
+
+          <p class="mb-1">SQL</p>
+          <div class="progress mb-3">
+            <div id="sqlBar" class="progress-bar bg-light-orange" role="progressbar" style="width: 0%">0%</div>
+          </div>
+
+          <p class="mb-1">Excel</p>
+          <div class="progress mb-3">
+            <div id="excelBar" class="progress-bar bg-success" role="progressbar" style="width: 0%">0%</div>
+          </div>
+
+          <p class="mb-1">Java</p>
+          <div class="progress mb-3">
+            <div id="javaBar" class="progress-bar bg-danger" role="progressbar" style="width: 0%">0%</div>
+          </div>
+
+          <p class="mb-1">C++</p>
+          <div class="progress mb-3">
+            <div id="cppBar" class="progress-bar bg-primary" role="progressbar" style="width: 0%">0%</div>
+          </div>
+
+          <p class="mb-1">HTML</p>
+          <div class="progress mb-3">
+            <div id="htmlBar" class="progress-bar bg-dark-orange" role="progressbar" style="width: 0%">0%</div>
+          </div>
+        </div>
+
+        <div class="tab-pane fade" id="nav-soft" role="tabpanel" aria-labelledby="nav-soft-tab">
+          <br>
+          <ul class="list-group">
+            <li class="list-group-item">
+              Communication – working with executives, managers and customers.
+            </li>
+            <li class="list-group-item">
+              Problem-solving – troubleshooting hardware, software and network issues.
+            </li>
+            <li class="list-group-item">
+              Strategic thinking – analysing sales and stock variances.
+            </li>
+            <li class="list-group-item">
+              Team leadership – supervising staff and coaching Under-8s GAA teams.
+            </li>
+          </ul>
+        </div>
+
+      </div>
+    </section>
+
+
+    <section id="projects" class="topics">
+      <h4>Projects</h4>
+      <p>
+        Below are some college and personal projects.
+      </p>
+
+      <h5 class="mt-4">Highlighted Projects</h5>
+
+      <div id="projectsCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel">
+
+        <ol class="carousel-indicators">
+          <li data-bs-target="#projectsCarousel" data-bs-slide-to="0" class="active"></li>
+          <li data-bs-target="#projectsCarousel" data-bs-slide-to="1"></li>
+        </ol>
+
+        <div class="carousel-inner">
+          <div class="carousel-item active" data-bs-interval="3000">
+            <img src="images/championsLeagueDashboard.jpg" width="550" height="275" alt="Champions League Dashboard">
+            <div class="carousel-caption d-none d-md-block">
+              <h5>Champions League Dashboard</h5>
+              <p>C++ project with custom vector and transaction classes.</p>
+            </div>
+          </div>
+
+          <div class="carousel-item" data-bs-interval="3000">
+            <img src="images/Excel_Dashboard.jpg" width="550" height="275" alt="Excel Dashboard">
+            <div class="carousel-caption d-none d-md-block">
+              <h5>Retail Sales Dashboard</h5>
+              <p>Python + Excel data analysis and visualisation.</p>
+            </div>
+          </div>
+        </div>
+
+        <a class="carousel-control-prev" href="#projectsCarousel" role="button" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Previous</span>
+        </a>
+        <a class="carousel-control-next" href="#projectsCarousel" role="button" data-bs-slide="next">
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Next</span>
+        </a>
+      </div>
+
+
+    </section>
+
+    <section id="education" class="topics">
+
+      <h4>Education</h4>
+
+      <div class="row">
+        <div class="col-8 text-center">
+          <table class="table table-hover">
+            <thead>
+              <tr>
+                <th>Programme</th>
+                <th>Years</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>BSc in Computing – Technological University of Dublin, Tallaght</td>
+                <td>2022 – Present (Year 4)</td>
+              </tr>
+              <tr>
+                <td>Higher Degree in Software Engineering – Technological University of Dublin, Tallaght</td>
+                <td>2019 – 2021</td>
+              </tr>
+            </tbody>
+          </table>
+
+          <h5 class="mt-4">Key Modules</h5>
+
+          <div class="accordion" id="modulesAccordion">
+            <div class="accordion-item">
+              <h2 class="accordion-header" id="headingBSc">
+                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseBSc"
+                  aria-expanded="true" aria-controls="collapseBSc">
+                  Computing modules
+                </button>
+              </h2>
+              <div id="collapseBSc" class="accordion-collapse collapse show" aria-labelledby="headingBSc"
+                data-bs-parent="#modulesAccordion">
+                <div class="accordion-body">
+                  <ul>
+                    <li>Software Development</li>
+                    <li>Database Administration & Analysis</li>
+                    <li>Data Analysis</li>
+                    <li>Advanced Database Technologies</li>
+                    <li>Software Quality Assurance & Testing</li>
+                    <li>Applied Machine Learning</li>
+                    <li>Interactive Media Design & Visualisation</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <h2 class="accordion-header" id="headingEng">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                  data-bs-target="#collapseEng" aria-expanded="false" aria-controls="collapseEng">
+                  Software Engineering modules
+                </button>
+              </h2>
+              <div id="collapseEng" class="accordion-collapse collapse" aria-labelledby="headingEng"
+                data-bs-parent="#modulesAccordion">
+                <div class="accordion-body">
+                  <ul>
+                    <li>Interactive Computer Programming</li>
+                    <li>Computer Aided Design</li>
+                    <li>Java Programming</li>
+                    <li>C++</li>
+                    <li>Python</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="col-4 text-center">
+          <img class="img-fluid rounded" src="images/TUDublin.jpg" width="400" height="400"
+            alt="TU Dublin – Tallaght" />
+        </div>
+
+      </div>
+    </section>
+
+    <section id="experience" class="topics">
+      <h4>Experience</h4>
+
+      <p>Below are some of my recent roles.</p><br>
+
+      <div class="row row-cols-1 row-cols-md-2 g-4">
+        <div class="col">
+          <div class="card h-100">
+            <div class="card-header">HSE – Executive Support Intern</div>
+            <div class="card-body">
+              <p class="mb-0"><b>Feb 2025 – Sept 2025</b></p>
+            </div>
+
+            <div class="card-footer">
+              <button type="button" class="btn btn-primary" onclick="showJobDetails(this)"
+                data-title="HSE – Executive Support Intern" data-dates="Feb 2025 – Sept 2025" data-img="images/hse.jpg"
+                data-points="Provided IT support to executives, troubleshooting laptops and software issues.|Assisted with hardware setup, maintenance and basic network troubleshooting.|Coordinated with suppliers and internal teams on accommodation and equipment needs.|Helped manage the Sender ID registry and monitor bulk SMS services.">
+                View job details
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col">
+          <div class="card h-100">
+            <div class="card-header">Brown Thomas Offspring – Supervisor</div>
+
+            <div class="card-body">
+              <p class="mb-0"><b>March 2023 – Jan 2025</b></p>
+            </div>
+
+            <div class="card-footer">
+              <button type="button" class="btn btn-primary" onclick="showJobDetails(this)"
+                data-title="Brown Thomas Offspring – Supervisor" data-dates="March 2023 – Jan 2025"
+                data-img="images/brownThomas.jpg"
+                data-points="Motivated and supported the team to boost productivity and efficiency.|Led by example with professionalism and strong work ethic.|Analysed weekly sales and stock counts to identify variances.|Trained staff on product knowledge and customer service.">
+                View job details
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col">
+          <div class="card h-100">
+            <div class="card-header">Office Shoes – Sales Assistant</div>
+
+            <div class="card-body">
+              <p class="mb-0"><b>Jan 2021 – Dec 2021</b></p>
+            </div>
+
+            <div class="card-footer">
+              <button type="button" class="btn btn-primary" onclick="showJobDetails(this)"
+                data-title="Office Shoes – Sales Assistant" data-dates="Jan 2021 – Dec 2021"
+                data-img="images/officeShoes.jpg"
+                data-points="Provided professional customer service and assistance.|Operated cash register and processed transactions accurately.|Maintained a clean, organised shop floor and stock room.">
+                View job details
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col">
+          <div class="card h-100">
+            <div class="card-header">Event Central – Event Staff</div>
+
+            <div class="card-body">
+              <p class="mb-0"><b>2018 – 2020</b></p>
+            </div>
+
+            <div class="card-footer">
+              <button type="button" class="btn btn-primary" onclick="showJobDetails(this)"
+                data-title="Event Central – Event Staff" data-dates="2018 – 2020" data-img="images/eventCentral.jpg"
+                data-points="Loaded/unloaded and set up event furniture safely.|Worked as part of a team to deliver events on time.">
+                View job details
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="modal fade" id="jobModal" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered modal-lg">
+        <div class="modal-content">
+
+          <div class="modal-header">
+            <h5 class="modal-title" id="jobModalTitle">Job details</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+
+          <div class="modal-body">
+            <p id="jobModalDates" class="mb-3"></p>
+
+            <div class="row g-3">
+              <div class="col-12 col-md-5">
+                <img id="jobModalImg" src="" class="img-fluid rounded" alt="Job photo">
+              </div>
+
+              <div class="col-12 col-md-7">
+                <ul id="jobModalList" class="mb-0"></ul>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+    <section id="hobbies" class="topics">
+      <h4>Hobbies & Additional Experience</h4>
+
+      <div class="row gy-4">
+        <div class="col-12 col-md-6">
+          <div class="card h-100">
+            <div class="card-body">
+              <h5 class="card-title">🏋️ Gym & Fitness</h5>
+              <p class="card-text">
+                Regular gym training to improve strength and overall fitness.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="col-12 col-md-6">
+          <div class="card h-100">
+            <div class="card-body">
+              <h5 class="card-title">🏐 GAA Coaching</h5>
+              <p class="card-text">
+                Voluntary Under-8s GAA coaching at Good Counsel GAA Club, building
+                leadership and communication skills.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="col-12 col-md-6">
+          <div class="card h-100">
+            <div class="card-body">
+              <h5 class="card-title">⚽ Greenhills Football Club</h5>
+              <p class="card-text">
+                Playing football for Greenhills/Greenpark FC LSFL, improving my fitness, teamwork,
+                and enjoying a very fun and intense environment during the football matches.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="col-12 col-md-6">
+          <div class="card h-100">
+            <div class="card-body">
+              <h5 class="card-title">🏎️ F1 Esports (F1 25)</h5>
+              <p class="card-text">
+                Competitive F1 esports gaming on F1 25, focusing on strategy,
+                consistency, and working with my teammate for the best possible result.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </section>
+
+    <section id="awards" class="topics">
+      <h4>Awards & Certifications</h4>
+      <p><b>Click an image</b> to view it larger and read details.</p>
+
+      <select id="awardsSelect" class="form-select" aria-label="Awards category" onchange="showAwardsCategory()"
+        style="max-width: 20em;">
+        <option value="all" selected>All</option>
+        <option value="certs">Certifications</option>
+        <option value="awards">Awards</option>
+      </select>
+
+      <br>
+
+      <div id="certsSection">
+        <h5>Certifications</h5>
+        <div class="row gy-4 row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-4">
+
+          <div class="col">
+            <img src="images/internship.jpg" class="img-fluid rounded awards-img" alt="Internship Certificate"
+              data-title="Internship Certificate"
+              data-desc="Certificate from my internship at HSE as an Executive Support intern."
+              onclick="showAwardImage(event);">
+          </div>
+
+          <div class="col">
+            <img src="images/excel_course_cert.jpg" class="img-fluid rounded awards-img" alt="Excel Course Certificate"
+              data-title="Excel for Data Analysis"
+              data-desc="Completed an Excel for Data Analysis course by Luke Barousse."
+              onclick="showAwardImage(event);">
+          </div>
+
+        </div>
+      </div>
+
+      <div id="awardsSection" class="mt-4">
+        <h5>Awards</h5>
+        <div class="row gy-4 row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-4">
+
+          <div class="col">
+            <img src="images/footballTrophy.jpg" class="img-fluid rounded awards-img" alt="Football trophies"
+              data-title="Football Trophies" data-desc="Football Trophy won with St.John Bosco FC (2018). "
+              onclick="showAwardImage(event);">
+          </div>
+
+          <div class="col">
+            <img src="images/F1Trophies.jpg" class="img-fluid rounded awards-img" alt="F1 trophies"
+              data-title="F1 Trophies" data-desc="Trophies won in F1 Esports (2023)." onclick="showAwardImage(event);">
+          </div>
+
+        </div>
+      </div>
+
+      <div class="modal fade" id="awardModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-md">
+          <div class="modal-content">
+            <div class="modal-header">
+              <h5 id="awardModalTitle" class="modal-title">Award / Certification</h5>
+              <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body text-center">
+              <img src="" class="modal-img img-fluid rounded" alt="Award preview">
+              <p id="awardModalDesc" class="mt-3 mb-0"></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="topics">
+      <h4>Contact Me</h4>
+      <p>Use the contact details or send me a direct message here.</p>
+
+      <div class="row gy-4">
+        <div class="col-12 col-lg-6">
+          <h5 class="mb-3">Contact details</h5>
+          <div class="px-2">
+            <ul class="list-group contact-list">
+              <li class="list-group-item"><b>Email:</b> adriancostea0002@gmail.com</li>
+              <li class="list-group-item"><b>Phone:</b> 087 445 1097</li>
+              <li class="list-group-item">
+                <b>GitHub:</b>
+                <a href="https://github.com/AdrianC0002" target="_blank">AdrianC0002</a>
+              </li>
+              <li class="list-group-item">
+                <b>LinkedIn:</b>
+                <a href="https://www.linkedin.com/in/adrian-costea/" target="_blank">
+                  linkedin.com/in/adrian-costea/
+                </a>
+              </li>
+              <li class="list-group-item"><b>Location:</b> Dublin, Ireland</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="col-12 col-lg-6">
+          <h5 class="mb-3">Send me a message</h5>
+
+          <form class="d-grid gap-3">
+            <div class="form-group">
+              <label for="emailInput" class="form-label">Your email address</label>
+              <input type="email" class="form-control" id="emailInput" placeholder="name@example.com" required>
+            </div>
+
+            <div class="form-group">
+              <label for="messageInput" class="form-label">Message</label>
+              <textarea class="form-control" id="messageInput" rows="4" placeholder="Type your message here"
+                required></textarea>
+            </div>
+
+            <div>
+              <button class="btn btn-primary" type="button" onclick="messageSent()">Send message</button>
+            </div>
+          </form>
+
+          <div id="successEmail" style="display: none;" class="mt-3">
+            <div class="alert alert-success alert-dismissible fade show d-flex align-items-center" role="alert">
+              <div>
+                <h4 class="alert-heading">Email sent!</h4>
+                <p class="mb-0">I will be in touch shortly.</p>
+              </div>
+              <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="py-3 text-center">
+      <small>&copy; 2025 Adrian Costea. All rights reserved.</small>
+    </footer>
+
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-C6RzsynM9kWDrMNeT87bh95OGNyZPhcTNXj1NW7RuBCsyN/o0jlpcV8Qyq46cDfL" crossorigin="anonymous">
+    </script>
+
+  <script src="js/script.js"></script>
+</body>
+
+</html>
